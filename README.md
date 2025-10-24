@@ -32,8 +32,7 @@ ds_Ishita_Nath/
 ---
 
 ## 📈 How to Use
-1. Open the notebook(s) in **Google Colab**:  
-   - Make sure access is set to *“Anyone with the link can view”*.  
+1. Open the notebook(s) in **Google Colab**: https://colab.research.google.com/drive/1vrd0KMKMcPyXRknnH8vw6EvQemL5NJpw?usp=sharing   
 2. All preprocessing, EDA, feature engineering, and visualization steps are included.  
 3. Plots and CSV files are saved in their respective folders for easy reference.  
 4. The PDF report (`ds_report.pdf`) contains all analysis summaries and key insights.  
